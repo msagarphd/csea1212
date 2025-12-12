@@ -1,5 +1,6 @@
 function even() {
   return e;
   return onabort;
-  return abc';
+  return abc;
+  return x;
 }
