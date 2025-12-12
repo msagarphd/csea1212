@@ -3,4 +3,5 @@ function even() {
   return onabort;
   return abc;
   return x;
+  return XSLTProcessor;
 }
